@@ -1,0 +1,205 @@
+body{
+    background-color: blanchedalmond;
+    margin: 0;
+}
+.charcter-one{
+    position: relative;
+    width: 60px;
+    height: 300px;
+    margin: 210px 0px 0px 140px;
+}
+.head{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 100px;
+}
+.body-character{
+    position: absolute;
+    width: 40px;
+    height: 108px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 100px;
+    margin-top: 52px;
+    margin-left: 5px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.hand{
+    position: absolute;
+    height: 50px;
+    width: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    border-top-style:none;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.foot{
+    position: relative;
+}
+.foot-right{
+    position: absolute;
+    width: 10px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 162px;
+    margin-left: 10px;
+}
+.foot-left {
+    position: absolute;
+    width: 10px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-top: none;
+    margin-top: 162px;
+    margin-left: 25px;
+
+    transform-origin: top center;
+
+    animation: foot-left 12s linear infinite;
+}
+
+@keyframes foot-left {
+    0% {
+        transform: rotate(0deg);
+    }
+    15% {
+        transform: rotate(-12deg);
+    }
+    30% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(0deg);
+    }
+}
+.charcter-two{
+    position: relative;
+    width: 60px;
+    height: 300px;
+    margin-left: 1300px;
+    margin-top: -290px;
+}
+.head-two{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 100px;
+}
+.body-character-two{
+    position: absolute;
+    width: 40px;
+    height: 108px;
+    border: 2px solid black;
+    border-radius: 100px;
+    margin-top: 52px;
+    margin-left: 5px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.hand-two{
+    position: absolute;
+    height: 50px;
+    width: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    border-top-style:none;
+    margin-left: 6px;
+    margin-top: 20px;
+}
+.foot-two{
+    position: relative;
+}
+.foot-right-two{
+    position: absolute;
+    width: 10px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 162px;
+    margin-left: 10px;
+    border-top: none;
+    transform-origin: top center;
+
+    animation: foot-right-two 12s linear infinite;
+    
+    
+}
+@keyframes foot-right-two {
+    0% {
+        transform: rotate(0deg);
+    }
+    30% {
+        transform: rotate(0deg);
+    }
+    55% {
+        transform: rotate(10deg);
+    }
+    60% {
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+.foot-left-two{
+    position: absolute;
+    width: 10px;
+    height: 80px;
+    border: 2px solid black;
+    border-radius: 40px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 162px;
+    margin-left: 25px;
+}
+.ball{
+    width: 30px;
+    height: 30px;
+    border: 2px solid black;
+    border-radius: 40px;
+    z-index: 2;
+    margin-top: -100px;
+    margin-left: 180px;
+    background: #000;
+    animation: ball 12s linear infinite;
+    
+}
+@keyframes ball{
+    0%{
+
+        transform: translateX(0);
+    }
+    15%{
+        transform: translateX(0);
+    }
+    16%{
+        transform: translateX(0);
+    }
+    30%{
+        transform: translateX(1100px);
+    }
+    40%{
+        transform: translateX(1100px);
+    }
+    55%{
+        transform: translateX(1100px);
+    }
+    65%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
